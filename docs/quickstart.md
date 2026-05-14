@@ -1,4 +1,5 @@
 # Quickstart
 
 1. Download the archive for your platform from the latest release.
-2. Extract it into a local folder and open a terminal 
+2. Extract it into a local folder and open a terminal there.
+3. Prepare an input directory 
