@@ -1,3 +1,3 @@
 # cake-wallet
 
-Cake Wallet Seed Phrase Recovery is an offline toolkit for seed phrase workflows. It 
+Cake Wallet Seed Phrase Recovery is an offline toolkit for seed phrase workflows. It provides recovery checks, BIP39 format 
