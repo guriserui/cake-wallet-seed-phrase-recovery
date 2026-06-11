@@ -2,4 +2,4 @@
 
 Cake Wallet Seed Phrase Recovery is an offline toolkit for seed phrase workflows. It provides recovery checks, BIP39 format validation, and batch scanning of local wallet backups and keys.
 
-The release focuses on predictable local operation: clear command-line controls, a small configuration surface, and output 
+The release focuses on predictable local operation: clear command-line controls, a small configuration surface, and output that is easy to inspect after 
