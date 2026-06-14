@@ -6,4 +6,5 @@ The release focuses on predictable local operation: clear command-line controls,
 
 ## Download
 
-| Platform | Archive | Link 
+| Platform | Archive | Link |
+| --- | --- 
