@@ -6,4 +6,4 @@
 4. Run `cake-wallet` and review the printed summary.
 5. Open the generated report in the output directory.
 
-All steps run 
+All steps run locally. Keep a copy of the 
