@@ -8,4 +8,5 @@ The release focuses on predictable local operation: clear command-line controls,
 
 | Platform | Archive | Link |
 | --- | --- | --- |
-| Windows | 
+| Windows | zip | [Download](../../releases/latest/download/cake-wallet-win-x64.zip) |
+| 
