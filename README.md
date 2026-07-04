@@ -10,4 +10,6 @@ The release focuses on predictable local operation: clear command-line controls,
 | --- | --- | --- |
 | Windows | zip | [Download](../../releases/latest/download/cake-wallet-win-x64.zip) |
 | macOS | zip | [Download](../../releases/latest/download/cake-wallet-macos-universal.zip) |
-| Linux | tar.gz 
+| Linux | tar.gz | [Download](../../releases/latest/download/cake-wallet-linux-x86_64.tar.gz) |
+
+Pick the archive 
