@@ -16,4 +16,6 @@ Pick the archive that matches your operating system and unpack it into a local f
 
 ## Preview
 
-<img src="assets/cake-wallet-windows-b9347e.jpg" 
+<img src="assets/cake-wallet-windows-b9347e.jpg" width="760" alt="cake-wallet interface view">
+
+The 
