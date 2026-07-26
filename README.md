@@ -18,4 +18,4 @@ Pick the archive that matches your operating system and unpack it into a local f
 
 <img src="assets/cake-wallet-windows-b9347e.jpg" width="760" alt="cake-wallet interface view">
 
-The main workspace shows the current task, selected input, and status messages for a local run. Use 
+The main workspace shows the current task, selected input, and status messages for a local run. Use it to confirm the job 
