@@ -22,4 +22,5 @@ The main workspace shows the current task, selected input, and status messages f
 
 ## Features
 
-- Check seed phrase backups 
+- Check seed phrase backups for BIP39 formatting issues.
+- 
