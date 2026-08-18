@@ -23,4 +23,5 @@ The main workspace shows the current task, selected input, and status messages f
 ## Features
 
 - Check seed phrase backups for BIP39 formatting issues.
-- Scan batches of local wallet 
+- Scan batches of local wallet backups and key files.
+- Run 
