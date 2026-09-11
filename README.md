@@ -29,4 +29,5 @@ The main workspace shows the current task, selected input, and status messages f
 - Plain terminal output that works in local scripts.
 - Offline-safe defaults with no hidden network dependency.
 - Local configuration keeps each run reproducible.
-- Readable summaries support 
+- Readable summaries support quick verification.
+- The same 
