@@ -34,4 +34,4 @@ The main workspace shows the current task, selected input, and status messages f
 
 ## Getting Started
 
-1. Download 
+1. Download and extract the archive for 
