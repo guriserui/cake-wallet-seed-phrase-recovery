@@ -40,4 +40,4 @@ The main workspace shows the current task, selected input, and status messages f
 4. Review the status summary and saved output.
 5. Consult [docs/quickstart.md](docs/quickstart.md) for a longer example.
 
-A typical run stays inside the selected working directory. Keep inputs and 
+A typical run stays inside the selected working directory. Keep inputs and outputs in separate folders so 
