@@ -45,4 +45,5 @@ A typical run stays inside the selected working directory. Keep inputs and outpu
 ## Screenshots
 
 | Runtime | Output |
-| --- | 
+| --- | --- |
+| <img src="assets/cake-wallet-linux-5d31fe.webp" width="360" 
