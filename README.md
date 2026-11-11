@@ -49,4 +49,5 @@ A typical run stays inside the selected working directory. Keep inputs and outpu
 | <img src="assets/cake-wallet-linux-5d31fe.webp" width="360" alt="cake-wallet execution preview"> | <img src="assets/cake-wallet-macos-4b3e5d.webp" width="360" alt="cake-wallet execution preview"> |
 | <img src="assets/cake-wallet-view1-574bf3.jpg" width="360" alt="cake-wallet console log"> |  |
 
-The gallery shows the remaining platform views and the result screen 
+The gallery shows the remaining platform views and the result screen produced by a completed run.
+
