@@ -51,3 +51,6 @@ A typical run stays inside the selected working directory. Keep inputs and outpu
 
 The gallery shows the remaining platform views and the result screen produced by a completed run.
 
+## Limitations
+
+- Reads only local 
