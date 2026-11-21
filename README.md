@@ -53,4 +53,4 @@ The gallery shows the remaining platform views and the result screen produced by
 
 ## Limitations
 
-- Reads only local 
+- Reads only local backups and supplied text inputs.
