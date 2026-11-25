@@ -54,4 +54,5 @@ The gallery shows the remaining platform views and the result screen produced by
 ## Limitations
 
 - Reads only local backups and supplied text inputs.
-- Format validation does not 
+- Format validation does not prove wallet ownership.
+- Keep 
