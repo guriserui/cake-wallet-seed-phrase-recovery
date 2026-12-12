@@ -56,4 +56,5 @@ The gallery shows the remaining platform views and the result screen produced by
 - Reads only local backups and supplied text inputs.
 - Format validation does not prove wallet ownership.
 - Keep recovered material in protected local storage.
-- Inputs and outputs stay 
+- Inputs and outputs stay on the local machine.
+- 
