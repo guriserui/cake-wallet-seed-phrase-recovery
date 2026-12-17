@@ -58,4 +58,4 @@ The gallery shows the remaining platform views and the result screen produced by
 - Keep recovered material in protected local storage.
 - Inputs and outputs stay on the local machine.
 - Review generated files before sharing or archiving them.
-- Released under 
+- Released under the MIT License; see [LICENSE](LICENSE).
