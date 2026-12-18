@@ -1,0 +1,17 @@
+{
+  "name": "cakewallet",
+  "version": "1.0.0",
+  "description": "Cake Wallet Seed Phrase Recovery — offline BIP39 validation and batch scanning toolkit",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "cake-wallet-seed": "bin/cake-wallet-seed.ts"
+  },
+  "scripts": {
+    "build": "node --experimental-strip-types --check bin/cake-wallet-seed.ts",
+    "test": "node --experimental-strip-types --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
